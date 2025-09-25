@@ -1,0 +1,38 @@
+body {
+    background-color: rgb(166, 166, 166);
+}
+
+h1 {
+    text-align: center;
+    color: brown;
+    background-color: aqua;
+    padding: 25px;
+    border: 30px 0px 30px 0px;
+    margin-top: 30px;
+}
+
+.link1 {
+    font-size: large;
+    background-color: orangered;
+    padding: 40px;
+    margin: auto;
+}
+
+.link2 {
+    font-size: large;
+    background-color: green;
+    padding: 40px;
+    margin: auto;
+}
+
+table {
+    border: 5px solid;
+    margin: 100px auto 0px auto;
+}
+
+th, td {
+    font-size: 30px;
+    border: 2px solid;
+    padding: 2px 10px 2px 10px;
+    text-align: left;
+}
